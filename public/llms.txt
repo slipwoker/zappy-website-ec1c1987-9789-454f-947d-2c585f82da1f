@@ -1,0 +1,59 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+הזמינו עיצובים גרפיים מקצועיים אונליין: לוגו, סטורי לאינסטגרם, דפי פרסום וכרטיסי ביקור. liebe der danae מביאה לכם עיצוב נגיש ויצירתי בקליק אחד.
+
+### סטודיו
+https://example.com/studio
+גלו את הסטודיו לעיצוב גרפי דיגיטלי שמתמחה בפתרונות יצירתיים למתכנני אירועים ובעלי עסקים. נפגשים עם הצוות, התהליך והחזון של DANAE&#39;.
+
+### עבודות
+https://example.com/work
+צפו בעבודות עיצוב גרפי דיגיטלי שיצרנו: לוגואים מרהיבים, סטורי אינסטגרם מושכות, דפי פרסום ועוד. קבלו השראה מהפרויקטים המוצלחים שלנו.
+
+### צור קשר
+https://example.com/contact
+צרו קשר עם DANAE&#39; והזמינו עיצוב גרפי דיגיטלי מותאם אישית. נשמח לשמוע על הפרויקט שלכם ולהפוך את החזון שלכם למציאות עיצובית מרשימה.
+
+### Products
+https://example.com/products
+המוצרים שלנו - DANAE'
+
+### Product Detail
+https://example.com/product/:slug
+פרטי המוצר - DANAE'
+
+### Category
+https://example.com/category/:slug
+מוצרים - DANAE'
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
